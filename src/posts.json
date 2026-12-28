@@ -1,0 +1,23 @@
+[
+    {
+        "title": "My Time at Wygo",
+        "subtitle": "How I spent my summer building software and community",
+        "href": "https://evananderson06.substack.com/p/my-time-at-wygo",
+        "date": "Sep 2026",
+        "image": "https://substackcdn.com/image/fetch/w_480,h_320,c_fill,f_auto,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe299f1cd-ac1f-42ed-b86c-b15d2783eecc_3848x2566.png"
+    },
+    {
+        "title": "How we Built MustDance in 18 Hours",
+        "subtitle": "TL;DR: We joined an 18 hour hackathon and built a Just Dance clone.",
+        "href": "https://evananderson06.substack.com/p/how-we-built-mustdance-in-18-hours",
+        "date": "Nov 2025",
+        "image": "https://substackcdn.com/image/fetch/w_480,h_320,c_fill,f_auto,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6f24321-bee0-4b22-ac1f-1da3166a9939_1238x676.png"
+    },
+    {
+        "title": "The Story of Manhunt",
+        "subtitle": "We built a real-time manhunt management system from scratch, ran two large scale events (~350 people), everything broke at the worst time, we improvised, people loved it.",
+        "href": "https://evananderson06.substack.com/p/the-story-of-manhunt",
+        "date": "Nov 2025",
+        "image": "https://substackcdn.com/image/fetch/w_480,h_320,c_fill,f_auto,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24988f41-ea9d-46c5-886a-dd78f599b9a0_6000x3376.jpeg"
+    }
+]

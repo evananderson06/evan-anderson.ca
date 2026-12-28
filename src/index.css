@@ -1,1 +1,32 @@
 @import "tailwindcss";
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* keep the page still behind the full-screen photo viewer */
+html:has(dialog[open]) {
+    overflow: hidden;
+}
+
+/* from just off the left edge to just off the right */
+@keyframes drift {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(100vw);
+    }
+}
+
+/* clouds gently rise and swell */
+@keyframes bob {
+    from {
+        transform: translateY(-3%) scale(0.98);
+    }
+    to {
+        transform: translateY(3%) scale(1.03, 1.01);
+    }
+}
